@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LSPosed 里默认勾选的作用域：小米运动健康 -->
+    <string-array name="xposed_scope">
+        <item>com.mi.health</item>
+    </string-array>
+</resources>

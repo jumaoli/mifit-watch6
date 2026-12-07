@@ -1,0 +1,397 @@
+[
+ {
+  "model": "miwear.watch.q65",
+  "name": "Q65",
+  "pd_id": 33742
+ },
+ {
+  "model": "miwear.watch.o65",
+  "name": "REDMI Watch 5",
+  "pd_id": 20266
+ },
+ {
+  "model": "miwear.watch.o65m",
+  "name": "REDMI Watch 5 eSIM",
+  "pd_id": 20267
+ },
+ {
+  "model": "miwear.watch.p65",
+  "name": "REDMI Watch 6",
+  "pd_id": 26572
+ },
+ {
+  "model": "miwear.watch.q65acn",
+  "name": "REDMI Watch 6 活力版",
+  "pd_id": 37741
+ },
+ {
+  "model": "miwear.watch.q69cn",
+  "name": "REDMI 手环 4",
+  "pd_id": 38828
+ },
+ {
+  "model": "lchz.watch.m65s",
+  "name": "Redmi Watch 3",
+  "pd_id": 9170
+ },
+ {
+  "model": "lchz.watch.m65ac",
+  "name": "Redmi Watch 3 青春版",
+  "pd_id": 13813
+ },
+ {
+  "model": "lchz.watch.n65",
+  "name": "Redmi Watch 4",
+  "pd_id": 14666
+ },
+ {
+  "model": "mijia.watch.band01",
+  "name": "Redmi 手环",
+  "pd_id": 1947
+ },
+ {
+  "model": "mijia.watch.m69",
+  "name": "Redmi 手环2",
+  "pd_id": 10391
+ },
+ {
+  "model": "miwear.watch.n69cn",
+  "name": "Redmi 手环3",
+  "pd_id": 20478
+ },
+ {
+  "model": "mijia.watch.v1",
+  "name": "Redmi 手表",
+  "pd_id": 2723
+ },
+ {
+  "model": "midr.watch.k65",
+  "name": "Redmi 手表 2",
+  "pd_id": 5223
+ },
+ {
+  "model": "miwear.watch.o61",
+  "name": "Xiaomi Watch 5",
+  "pd_id": 22326
+ },
+ {
+  "model": "miwear.watch.o61lte",
+  "name": "Xiaomi Watch 5 eSIM",
+  "pd_id": 22410
+ },
+ {
+  "model": "miwear.watch.q61",
+  "name": "Xiaomi Watch 6",
+  "pd_id": 34488
+ },
+ {
+  "model": "miwear.watch.q61lte",
+  "name": "Xiaomi Watch 6 eSIM",
+  "pd_id": 34487
+ },
+ {
+  "model": "midr.watch.k63",
+  "name": "Xiaomi Watch Color 2",
+  "pd_id": 5520
+ },
+ {
+  "model": "mijia.watch.n60",
+  "name": "Xiaomi Watch H1",
+  "pd_id": 10268
+ },
+ {
+  "model": "mijia.watch.n60e",
+  "name": "Xiaomi Watch H1 E",
+  "pd_id": 19602
+ },
+ {
+  "model": "midr.watch.k62",
+  "name": "Xiaomi Watch S1",
+  "pd_id": 5306
+ },
+ {
+  "model": "mijia.watch.l61",
+  "name": "Xiaomi Watch S1 Pro",
+  "pd_id": 7673
+ },
+ {
+  "model": "midr.watch.m62a",
+  "name": "Xiaomi Watch S2 42mm",
+  "pd_id": 9257
+ },
+ {
+  "model": "midr.watch.m62s",
+  "name": "Xiaomi Watch S2 46mm",
+  "pd_id": 9255
+ },
+ {
+  "model": "mijia.watch.n62",
+  "name": "Xiaomi Watch S3",
+  "pd_id": 14614
+ },
+ {
+  "model": "mijia.watch.n62car",
+  "name": "Xiaomi Watch S3 eSIM",
+  "pd_id": 17505
+ },
+ {
+  "model": "mijia.watch.n62cg",
+  "name": "Xiaomi Watch S3 eSIM",
+  "pd_id": 18033
+ },
+ {
+  "model": "mijia.watch.n62lte",
+  "name": "Xiaomi Watch S3 eSIM",
+  "pd_id": 14732
+ },
+ {
+  "model": "mijia.watch.o62",
+  "name": "Xiaomi Watch S4",
+  "pd_id": 19969
+ },
+ {
+  "model": "miwear.watch.o63",
+  "name": "Xiaomi Watch S4 41mm",
+  "pd_id": 24414
+ },
+ {
+  "model": "mijia.watch.n62s",
+  "name": "Xiaomi Watch S4 Sport",
+  "pd_id": 14792
+ },
+ {
+  "model": "mijia.watch.o62lte",
+  "name": "Xiaomi Watch S4 eSIM",
+  "pd_id": 19970
+ },
+ {
+  "model": "mijia.watch.o62m",
+  "name": "Xiaomi Watch S4 eSIM",
+  "pd_id": 19971
+ },
+ {
+  "model": "miwear.watch.q63",
+  "name": "Xiaomi Watch S5",
+  "pd_id": 34102
+ },
+ {
+  "model": "miwear.watch.p62",
+  "name": "Xiaomi Watch S5 46mm",
+  "pd_id": 27469
+ },
+ {
+  "model": "miwear.watch.p62lte",
+  "name": "Xiaomi Watch S5 eSIM 46mm",
+  "pd_id": 28155
+ },
+ {
+  "model": "miwear.headphone.o73cn",
+  "name": "Xiaomi 骨传导耳机2",
+  "pd_id": 22367
+ },
+ {
+  "model": "xiaomi.watch.mifit1",
+  "name": "Zepp Life",
+  "pd_id": 72646
+ },
+ {
+  "model": "mihlth.xiaomi.fitness.phone",
+  "name": "[null]",
+  "pd_id": -1
+ },
+ {
+  "model": "mihlth.xiaomi.tv.app",
+  "name": "[null]",
+  "pd_id": -1
+ },
+ {
+  "model": "yunmai.scales.ms3001",
+  "name": "小米八电极体脂秤",
+  "pd_id": 9710
+ },
+ {
+  "model": "miwear.watch.o66cn",
+  "name": "小米手环10",
+  "pd_id": 23034
+ },
+ {
+  "model": "miwear.watch.o66nfc",
+  "name": "小米手环10 NFC版",
+  "pd_id": 23035
+ },
+ {
+  "model": "miwear.watch.p67cn",
+  "name": "小米手环10 Pro",
+  "pd_id": 29598
+ },
+ {
+  "model": "miwear.watch.p67tc",
+  "name": "小米手环10 Pro 陶瓷版",
+  "pd_id": 29599
+ },
+ {
+  "model": "miwear.watch.o66lj",
+  "name": "小米手环10 耀影金特别版",
+  "pd_id": 24968
+ },
+ {
+  "model": "miwear.watch.o66tc",
+  "name": "小米手环10 陶瓷版",
+  "pd_id": 23036
+ },
+ {
+  "model": "miwear.watch.q66cn",
+  "name": "小米手环11",
+  "pd_id": 34834
+ },
+ {
+  "model": "miwear.watch.q66nfc",
+  "name": "小米手环11 NFC版",
+  "pd_id": 34835
+ },
+ {
+  "model": "miwear.watch.q66u",
+  "name": "小米手环11 全金属版",
+  "pd_id": 34838
+ },
+ {
+  "model": "miwear.watch.q66ys",
+  "name": "小米手环11 原神定制版",
+  "pd_id": 40471
+ },
+ {
+  "model": "miwear.watch.q66tc",
+  "name": "小米手环11 陶瓷版",
+  "pd_id": 34836
+ },
+ {
+  "model": "hmpace.bracelet.v5",
+  "name": "小米手环5",
+  "pd_id": 2616
+ },
+ {
+  "model": "hmpace.bracelet.v5h",
+  "name": "小米手环5 NFC版",
+  "pd_id": 2615
+ },
+ {
+  "model": "hmpace.motion.v6",
+  "name": "小米手环6",
+  "pd_id": 4439
+ },
+ {
+  "model": "hmpace.motion.v6nfc",
+  "name": "小米手环6 NFC版",
+  "pd_id": 4440
+ },
+ {
+  "model": "hmpace.watch.v7",
+  "name": "小米手环7",
+  "pd_id": 7800
+ },
+ {
+  "model": "hmpace.watch.v7nfc",
+  "name": "小米手环7 NFC版",
+  "pd_id": 7801
+ },
+ {
+  "model": "hqbd3.watch.l67",
+  "name": "小米手环7 Pro",
+  "pd_id": 6885
+ },
+ {
+  "model": "miwear.watch.m66",
+  "name": "小米手环8",
+  "pd_id": 11814
+ },
+ {
+  "model": "miwear.watch.m66nfc",
+  "name": "小米手环8 NFC版",
+  "pd_id": 11816
+ },
+ {
+  "model": "lchz.watch.m67",
+  "name": "小米手环8 Pro",
+  "pd_id": 13188
+ },
+ {
+  "model": "lchz.watch.m67ys",
+  "name": "小米手环8 Pro 原神定制版",
+  "pd_id": 16859
+ },
+ {
+  "model": "miwear.watch.m66dsn",
+  "name": "小米手环8 迪士尼100周年限定版",
+  "pd_id": 14215
+ },
+ {
+  "model": "miwear.watch.n66cn",
+  "name": "小米手环9",
+  "pd_id": 17575
+ },
+ {
+  "model": "miwear.watch.n66nfc",
+  "name": "小米手环9 NFC版",
+  "pd_id": 17576
+ },
+ {
+  "model": "miwear.watch.n67cn",
+  "name": "小米手环9 Pro",
+  "pd_id": 19330
+ },
+ {
+  "model": "miwear.watch.n66tc",
+  "name": "小米手环9 陶瓷特别版",
+  "pd_id": 17992
+ },
+ {
+  "model": "xiaomi.watch.mars",
+  "name": "小米手表",
+  "pd_id": 1711
+ },
+ {
+  "model": "midr.watch.ds",
+  "name": "小米手表Color",
+  "pd_id": 1289
+ },
+ {
+  "model": "midr.watch.sports",
+  "name": "小米手表Color 运动版",
+  "pd_id": 2851
+ },
+ {
+  "model": "mihlth.xiaomi.fitness.app",
+  "name": "小米运动健康",
+  "pd_id": -1
+ },
+ {
+  "model": "yesoul.exbike.jsc01y",
+  "name": "米家动感单车 自发电版",
+  "pd_id": 6891
+ },
+ {
+  "model": "ksmb.treadmill.m2",
+  "name": "米家智能跑步机",
+  "pd_id": 10485
+ },
+ {
+  "model": "yunmai.jmprope.sr803",
+  "name": "米家智能跳绳",
+  "pd_id": 9050
+ },
+ {
+  "model": "yunmai.jmprope.sr805",
+  "name": "米家智能跳绳 酒红色",
+  "pd_id": 18608
+ },
+ {
+  "model": "ksmb.treadmill.m1v1",
+  "name": "米家跑步机",
+  "pd_id": 5508
+ },
+ {
+  "model": "mj1205.motion.ecg",
+  "name": "米家运动心电T恤",
+  "pd_id": 2211
+ }
+]

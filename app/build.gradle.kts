@@ -15,8 +15,8 @@ android {
         applicationId = "io.github.jumaoli.mifitwatch6"
         minSdk = 33
         targetSdk = 37
-        versionCode = 14
-        versionName = "1.3.10"
+        versionCode = 15
+        versionName = "1.3.11"
     }
 
     buildFeatures {
@@ -81,6 +81,7 @@ dependencies {
 
     implementation(libs.commonmark)
 }
+
 
 
 

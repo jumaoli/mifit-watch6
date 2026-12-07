@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="target">miwear.watch.p65</string>
+    <string name="sources">miwear.watch.o61lte,miwear.watch.o61</string>
+    <string name="source_name">Xiaomi Watch 5</string>
+    <string name="target_name">REDMI Watch 6</string>
+    <boolean name="enabled" value="true" />
+</map>
