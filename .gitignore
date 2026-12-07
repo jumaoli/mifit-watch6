@@ -1,0 +1,18 @@
+# 构建产物
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名
+*.jks
+*.keystore
+
+# 临时
+*.log
+tools/icon-1024.png
+dist/*.apk

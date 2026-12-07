@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Watch Identity</string>
+    <string name="xposed_description">Replace the bound watch identity in Mi Fitness with any Xiaomi watch or band</string>
+
+    <string name="tab_config">Config</string>
+    <string name="tab_changelog">Log</string>
+    <string name="tab_about">About</string>
+
+    <string name="status_on">Active</string>
+    <string name="status_off">Disabled</string>
+    <string name="enable_spoof">Enable spoofing</string>
+    <string name="target_section">Target identity</string>
+    <string name="target_model_label">Target model</string>
+    <string name="target_name_label">Target display name</string>
+    <string name="source_section">Source device</string>
+    <string name="source_models_label">Source models (comma separated)</string>
+    <string name="source_name_label">Source name prefix</string>
+    <string name="advanced">Advanced</string>
+    <string name="save">Save</string>
+    <string name="reset">Reset</string>
+    <string name="pick_device">Pick device</string>
+    <string name="search_hint">Search name or model</string>
+    <string name="saved_toast">Saved. Force-stop Mi Fitness and reopen to apply.</string>
+    <string name="reset_toast">Reset to defaults</string>
+    <string name="open_mifit">Open Mi Fitness</string>
+    <string name="no_device">No matching device</string>
+
+    <string name="about_title">About</string>
+    <string name="about_version">Version</string>
+    <string name="about_scope">Scope</string>
+    <string name="about_desc">Replaces the product identity of the bound device inside Mi Fitness, unlocking the watch faces and product config of the target model.</string>
+    <string name="about_language">Language</string>
+    <string name="lang_system">Follow system</string>
+    <string name="lang_zh">简体中文</string>
+    <string name="lang_en">English</string>
+    <string name="about_howto">How to use</string>
+    <string name="about_howto_body">1. Enable the module in LSPosed and check “Mi Fitness”\n2. Reboot once; later config changes only need force-stopping Mi Fitness\n3. Open this app at least once after installing, otherwise the module cannot read the config</string>
+</resources>

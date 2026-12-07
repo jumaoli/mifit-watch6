@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">手表身份替换</string>
+    <string name="xposed_description">把小米运动健康里绑定的手表身份替换成任意小米手表 / 手环</string>
+
+    <string name="tab_config">配置</string>
+    <string name="tab_changelog">日志</string>
+    <string name="tab_about">关于</string>
+
+    <string name="status_on">生效中</string>
+    <string name="status_off">已停用</string>
+    <string name="enable_spoof">启用替换</string>
+    <string name="target_section">目标身份</string>
+    <string name="target_model_label">目标型号</string>
+    <string name="target_name_label">目标显示名</string>
+    <string name="source_section">源设备</string>
+    <string name="source_models_label">源型号（逗号分隔）</string>
+    <string name="source_name_label">源显示名前缀</string>
+    <string name="advanced">高级</string>
+    <string name="save">保存</string>
+    <string name="reset">恢复默认</string>
+    <string name="pick_device">选择设备</string>
+    <string name="search_hint">搜索名称或型号</string>
+    <string name="saved_toast">已保存，强行停止小米运动健康后重新打开即可生效</string>
+    <string name="reset_toast">已恢复默认配置</string>
+    <string name="open_mifit">打开小米运动健康</string>
+    <string name="no_device">没有匹配的设备</string>
+
+    <string name="about_title">关于</string>
+    <string name="about_version">版本</string>
+    <string name="about_scope">作用域</string>
+    <string name="about_desc">在小米运动健康里替换设备的产品身份，解锁对应型号的表盘与产品配置。</string>
+    <string name="about_language">语言</string>
+    <string name="lang_system">跟随系统</string>
+    <string name="lang_zh">简体中文</string>
+    <string name="lang_en">English</string>
+    <string name="about_howto">使用说明</string>
+    <string name="about_howto_body">1. 在 LSPosed 中启用模块并勾选「小米运动健康」\n2. 重启手机，之后改动配置只需强行停止小米运动健康\n3. 装好后请先打开一次本应用，否则模块读不到配置</string>
+</resources>
