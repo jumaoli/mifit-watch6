@@ -86,7 +86,7 @@ public final class Config {
     public static void reset(Context c) {
         SharedPreferences.Editor e = sp(c).edit();
         e.remove(KEY_SOURCES).remove(KEY_TARGET).remove(KEY_SOURCE_NAME).remove(KEY_TARGET_NAME)
-                .remove(KEY_SN).remove(KEY_FW).remove(KEY_PDID_SRC).remove(KEY_PDID_TGT);
+                .remove(KEY_SN).remove(KEY_FW).remove(KEY_MODEL).remove(KEY_MAC).remove(KEY_PDID_SRC).remove(KEY_PDID_TGT);
         e.commit();
         relaxPermissions(c);
     }
@@ -95,6 +95,8 @@ public final class Config {
 
     public static final String KEY_SN = "sn_override";
     public static final String KEY_FW = "fw_override";
+    public static final String KEY_MODEL = "model_override";
+    public static final String KEY_MAC = "mac_override";
     public static final String KEY_PDID_SRC = "pdid_source";
     public static final String KEY_PDID_TGT = "pdid_target";
 
@@ -112,6 +114,22 @@ public final class Config {
 
     public static void setFw(Context c, String v) {
         sp(c).edit().putString(KEY_FW, v == null ? "" : v.trim()).commit();
+    }
+
+    public static String deviceModel(Context c) {
+        return sp(c).getString(KEY_MODEL, "");
+    }
+
+    public static void setDeviceModel(Context c, String v) {
+        sp(c).edit().putString(KEY_MODEL, v == null ? "" : v.trim()).commit();
+    }
+
+    public static String mac(Context c) {
+        return sp(c).getString(KEY_MAC, "");
+    }
+
+    public static void setMac(Context c, String v) {
+        sp(c).edit().putString(KEY_MAC, v == null ? "" : v.trim()).commit();
     }
 
     public static String pdIdSource(Context c) {
@@ -153,6 +171,8 @@ public final class Config {
             o.put("targetName", targetName(c));
             o.put("sn", sn(c));
             o.put("fw", fw(c));
+            o.put("deviceModel", deviceModel(c));
+            o.put("mac", mac(c));
             o.put("pdIdSource", pdIdSource(c));
             o.put("pdIdTarget", pdIdTarget(c));
         } catch (Throwable ignored) {

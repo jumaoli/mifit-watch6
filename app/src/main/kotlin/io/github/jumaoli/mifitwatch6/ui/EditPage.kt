@@ -47,6 +47,8 @@ fun EditPage(
     var targetName by remember { mutableStateOf(Config.targetName(ctx)) }
     var sn by remember { mutableStateOf(Config.sn(ctx)) }
     var fw by remember { mutableStateOf(Config.fw(ctx)) }
+    var deviceModel by remember { mutableStateOf(Config.deviceModel(ctx)) }
+    var mac by remember { mutableStateOf(Config.mac(ctx)) }
     var pdIdSrc by remember { mutableStateOf(Config.pdIdSource(ctx)) }
     var pdIdTgt by remember { mutableStateOf(Config.pdIdTarget(ctx)) }
     // 正在从库里挑 pd_id 的字段："src" / "tgt" / null
@@ -112,6 +114,18 @@ fun EditPage(
                         singleLine = true,
                     )
                     TextField(
+                        value = deviceModel,
+                        onValueChange = { deviceModel = it },
+                        label = "设备型号（留空不改，如 M2505W1）",
+                        singleLine = true,
+                    )
+                    TextField(
+                        value = mac,
+                        onValueChange = { mac = it },
+                        label = "MAC 地址（留空不改）",
+                        singleLine = true,
+                    )
+                    TextField(
                         value = pdIdSrc,
                         onValueChange = { pdIdSrc = it },
                         label = "源 pd_id（留空表示不限制）",
@@ -141,6 +155,8 @@ fun EditPage(
                             Config.save(ctx, sources, target, sourceName, targetName)
                             Config.setSn(ctx, sn)
                             Config.setFw(ctx, fw)
+                            Config.setDeviceModel(ctx, deviceModel)
+                            Config.setMac(ctx, mac)
                             Config.setPdIdSource(ctx, pdIdSrc)
                             Config.setPdIdTarget(ctx, pdIdTgt)
                             Toast.makeText(ctx, R.string.saved_toast, Toast.LENGTH_LONG).show()
@@ -158,6 +174,8 @@ fun EditPage(
                         targetName = Config.targetName(ctx)
                         sn = Config.sn(ctx)
                         fw = Config.fw(ctx)
+                        deviceModel = Config.deviceModel(ctx)
+                        mac = Config.mac(ctx)
                         pdIdSrc = Config.pdIdSource(ctx)
                         pdIdTgt = Config.pdIdTarget(ctx)
                         Toast.makeText(ctx, R.string.reset_toast, Toast.LENGTH_SHORT).show()

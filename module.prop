@@ -1,6 +1,6 @@
 ﻿id=mifit_watch6
 name=手表身份替换
-version=v1.3.11
-versionCode=15
+version=v1.3.14
+versionCode=18
 author=jumaoli
 description=在小米运动健康里替换设备的产品身份。可选 214 款设备，支持型号 / 显示名 / 序列号 / 软件版本 / pd_id 覆盖，界面为 HyperOS 风格。

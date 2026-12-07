@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="enabled" value="true" />
+    <string name="sources">miwear.watch.o61lte,miwear.watch.o61</string>
+    <string name="source_name">Xiaomi Watch 5</string>
+    <string name="target">miwear.watch.q61lte</string>
+    <string name="target_name">Xiaomi Watch 6</string>
+    <string name="sn_override">65344/SPOOF0000001</string>
+    <string name="fw_override">OS6.0.1.0.WATCH6DEV</string>
+    <string name="model_override">Q61</string>
+    <string name="mac_override">B0:A3:F2:11:22:33</string>
+</map>

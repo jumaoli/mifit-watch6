@@ -59,7 +59,8 @@ public class ConfigProvider extends ContentProvider {
                 }
             }
             String s = new String(buf, "UTF-8").trim();
-            return s.startsWith("{") ? s : null;
+            // 只有显式写了 "debug":true 才生效，避免陈旧的调试文件悄悄盖掉真实配置
+            return s.startsWith("{") && s.contains("\"debug\":true") ? s : null;
         } catch (Throwable t) {
             return null;
         }

@@ -42,6 +42,9 @@ public class HookEntry implements IXposedHookLoadPackage {
     private static volatile boolean sParsing = false;
     private static volatile String sSn = "";
     private static volatile String sFw = "";
+    private static volatile String sDeviceModel = "";
+    private static volatile String sMac = "";
+    private static volatile boolean sInSetText = false;
     private static volatile String sPdIdSrc = "";
     private static volatile String sPdIdTgt = "";
     private static int sLogCount = 0;
@@ -178,11 +181,13 @@ public class HookEntry implements IXposedHookLoadPackage {
             sTargetName = o.optString("targetName", Config.DEF_TARGET_NAME).trim();
             sSn = o.optString("sn", "").trim();
             sFw = o.optString("fw", "").trim();
+            sDeviceModel = o.optString("deviceModel", "").trim();
+            sMac = o.optString("mac", "").trim();
             sPdIdSrc = o.optString("pdIdSource", "").trim();
             sPdIdTgt = o.optString("pdIdTarget", "").trim();
             XposedBridge.log("[MiFitWatch6] config from " + source + ": enabled=" + sEnabled
                     + " sources=" + sSources + " target=" + sTarget
-                    + " name=" + sSourceName + "->" + sTargetName);
+                    + " name=" + sSourceName + "->" + sTargetName + " sn=" + sSn + " fw=" + sFw + " model=" + sDeviceModel + " mac=" + sMac);
             return true;
         } catch (Throwable t) {
             XposedBridge.log("[MiFitWatch6] parse config failed: " + t);
@@ -215,6 +220,8 @@ public class HookEntry implements IXposedHookLoadPackage {
         hook(cl, "org.json.JSONObject", "optString", new Class<?>[]{String.class, String.class});
         // Gson
         hook(cl, "com.google.gson.stream.JsonReader", "nextString", new Class<?>[]{});
+        // 蓝牙上报的设备信息（型号 / 软件版本 / 序列号 / MAC）直接进 TextView
+        hookTextView(cl);
     }
 
     private static final XC_MethodHook REWRITE = new XC_MethodHook() {
@@ -335,5 +342,79 @@ public class HookEntry implements IXposedHookLoadPackage {
             return sTargetName + s.substring(sSourceName.length());
         }
         return s;
+    }
+
+    // ------------------------------------------------------------ 设备信息（蓝牙上报）
+
+    /** 65344/CRAG526VP00166 */
+    private static final java.util.regex.Pattern P_SN =
+            java.util.regex.Pattern.compile("^\\d{3,6}/[A-Z0-9]{6,}$");
+    /** OS4.0.196.0.VOFAECNXM */
+    private static final java.util.regex.Pattern P_FW =
+            java.util.regex.Pattern.compile("^OS\\d[0-9.]*\\.[A-Z0-9]+$");
+    /** B0:A3:F2:D9:C2:41 */
+    private static final java.util.regex.Pattern P_MAC =
+            java.util.regex.Pattern.compile("^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$");
+    /** M2505W1 */
+    private static final java.util.regex.Pattern P_MODEL =
+            java.util.regex.Pattern.compile("^[A-Z]{1,3}\\d{4}[A-Z0-9]{1,3}$");
+
+    private static void hookTextView(ClassLoader cl) {
+        try {
+            Class<?> tv = Class.forName("android.widget.TextView", false, cl);
+            XposedHelpers.findAndHookMethod(tv, "setText", CharSequence.class, new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    if (sInSetText) {
+                        return;
+                    }
+                    Object a = param.args[0];
+                    if (!(a instanceof CharSequence)) {
+                        return;
+                    }
+                    String origin = a.toString();
+                    String replaced = rewriteDeviceText(origin);
+                    if (replaced == null) {
+                        return;
+                    }
+                    sInSetText = true;
+                    try {
+                        param.args[0] = replaced;
+                        if (sLogCount < MAX_LOG) {
+                            sLogCount++;
+                            XposedBridge.log("[MiFitWatch6] text " + origin + " -> " + replaced);
+                        }
+                    } finally {
+                        sInSetText = false;
+                    }
+                }
+            });
+            XposedBridge.log("[MiFitWatch6] hooked TextView.setText");
+        } catch (Throwable t) {
+            XposedBridge.log("[MiFitWatch6] skip TextView.setText: " + t);
+        }
+    }
+
+    /** 按格式特征识别设备信息，命中且有覆盖值时才替换。 */
+    private static String rewriteDeviceText(String s) {
+        if (s == null || s.isEmpty() || s.length() > 64) {
+            return null;
+        }
+        try {
+            if (!empty(sSn) && P_SN.matcher(s).matches()) {
+                return sSn;
+            }
+            if (!empty(sFw) && P_FW.matcher(s).matches()) {
+                return sFw;
+            }
+            if (!empty(sMac) && P_MAC.matcher(s).matches()) {
+                return sMac;
+            }
+            if (!empty(sDeviceModel) && P_MODEL.matcher(s).matches()) {
+                return sDeviceModel;
+            }
+        } catch (Throwable ignored) {
+        }
+        return null;
     }
 }
